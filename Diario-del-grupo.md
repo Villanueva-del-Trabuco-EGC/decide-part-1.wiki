@@ -1,5 +1,5 @@
 # Diario del equipo de decide-part-villanueva-del-trabuco-1
-#### Curso escolar: 2021/2022
+#### Curso escolar: 2022/2023
 #### Asignatura: Evolución y gestión de la configuración
 ## Miembros del equipo
 
