@@ -7,9 +7,9 @@
 ## Miembros del equipo (esfuerzo):
 
 | Miembro                              | Implicación |
-| ------------------------------------ | ----------- |
-| Álvarez Caro, Pablo                  | 10          |
-| Marín Gómez, Pablo                   | 10          |
-| Migueles Domínguez, Francisco Javier | 10          |
-| Ruiz Gil, Diego                      | 10          |
-| Zamora Fernández, David              | 10          |
+| -------------------------------------------------------------------- | ----------- |
+| [Álvarez Caro, Pablo](https://github.com/Pabalvcar)                  | 10          |
+| [Marín Gómez, Pablo](https://github.com/TheNeoStormZ)                | 10          |
+| [Migueles Domínguez, Francisco Javier](https://github.com/Framigdom) | 10          |
+| [Ruiz Gil, Diego](https://github.com/DiegoRuizGil)                   | 10          |
+| [Zamora Fernández, David](https://github.com/Dr-Vell)                | 10          |
