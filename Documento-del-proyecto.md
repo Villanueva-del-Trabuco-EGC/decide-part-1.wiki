@@ -94,13 +94,13 @@ La aplicación Visual Studio Code, a la cual nos referiremos como IDE, nos permi
 
 Tanto Firefox como Chrome se utilizarán para comprobar que la plataforma web funciona de la forma que se espera, haciendo uso si fuera necesario de sus relativas herramientas de desarrollo, incluidas por defecto.
 
-Intalación del eltorno:
+_**Intalación del entorno:**_
 
 Linux:
 
 Para instalar VSCode en Ubuntu Linux se deben seguir los siguientes pasos:
 
-1 ) Dirijase a [https://code.visualstudio.com/download](https://code.visualstudio.com/download)
+ 1) Dirijase a [https://code.visualstudio.com/download](https://code.visualstudio.com/download)
  2) Descarge el archivo .deb para la arquitectura de su sistema (normalmente suele ser x64, x86_64 o amd64)
  
  3) Abra una terminal en la carpeta donde haya descargado el fichero y ejecute:
@@ -111,7 +111,7 @@ Para instalar VSCode en Ubuntu Linux se deben seguir los siguientes pasos:
  
  Para instalar las extensiones de VSCode, simplemente se dirige dentro de VSCode a la tienda de extensiones y se busca por su nombre
  
- Instalación de decide
+_** Instalación de decide**_
  
  1) Clone el repositorio
  2) Instale python3.8 con: 
