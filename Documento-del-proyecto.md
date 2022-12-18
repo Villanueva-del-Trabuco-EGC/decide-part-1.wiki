@@ -77,16 +77,16 @@ También se encargará de generar los diferentes informes necesarios de estos re
 El equipo usará las siguientes herramientas para desarrollar el proyecto:
 
 Microsoft Visual Studio Code (v1.73 o superior)
-Python 3.8
-Firefox 105
-Chrome 107
-Django 2.0.12
-Bootstrap 4
+* Python 3.8
+* Firefox 105
+* Chrome 107
+* Django 2.0.12
+* Bootstrap 4
 
 En conjunto a estas herramientas, se hará uso de las siguientes extensiones del IDE utilizado:
 Soporte de Python en VSCode (Pylance)
-Live Share
-Spanish Language Pack for Visual Studio Code
+* Live Share
+* Spanish Language Pack for Visual Studio Code
 
 El framework Django, al cual desde ahora nos referiremos como Framework, será utilizado como la base del proyecto, administrando los modelos, las vistas y los controladores del proyecto. A este le asistirá Bootstrap, otro framework orientado a facilitar un desarrollo más ágil de las vistas, proporcionando un modelo básico de vista con características iniciales como la adaptación de la vista en función del dispositivo.
 
