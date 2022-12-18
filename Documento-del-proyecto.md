@@ -207,6 +207,22 @@ python3.8 ./manage.py createsuperuser
 
 # Ejercicio de propuesta de cambios
 
+Presentamos el siguiente cambio a realizar en el sistema:
+
+- Actualizar a Django4
+
+En primer lugar, al encontrar una propuesta de cambio al sistema, en principio por alguien perteneciente a alguno de los dos equipos de desarrollo, esta se debate entre ambas parts mediante la celebración de una reunión acordada previamente entre todos los miembros. Durante el debate se presenta el cambio, se discute su impacto en el proyecto y las ventajas/desventajas de su aplicación. 
+
+Una vez se apruebe mediante votación con mayoría simple, el cambio en sí deberá ser documentado y añadido al tablero de GitHub Actions.  La nueva tarea se añade a la columna “TO DO” y se asocia a un desarrollador, que será el encargado de realizar la tarea en sí. 
+
+A continuación se crea la rama específica para la tarea, dentro del repositorio del part al que pertenezca el encargado de la tarea. Esta rama tendrá el nombre siguiente:
+- actualizar-Django4/miembro
+
+A partir de entonces, el encargado debe desarrollar los cambios pertinentes en el sistema para satisfacer el cambio propuesto, subiendo sus cambios periódicamente a su rama e integrándose con la rama master del repositorio. Para hacer esos cambios clona el repositorio con git clone <urlRepo> y luego se irá a la rama correspondiente git checkout actualizar-Django4/miembro  y cuando estén listos mergerara con  git add ., git commit -m “[Label] Titulo \n\n  Descripción”. Justo después de esto , se subirá y se hará desde el navegador una pull hacia master y un miembro de tu part será revisor de ella. Tras realizar la pull request mover la tarea del tablero hacia In Review, una vez que el revisor de el visto bueno, se moverá a Done.
+
+Si hay problemas en la funcionalidad , se creará una issue como se ha explicado en la sección de “Visión general de proceso”.
+
+
 # Conclusiones y trabajo futuro
 
 En conclusión, este cuatrimestre hemos aprendido la gestión y evaluación de proyectos grandes a pesar de este cambio de horario en comparación al año pasado el cual el cuatrimestre acaba en enero y se podría tener un baremos más de tiempo. 
