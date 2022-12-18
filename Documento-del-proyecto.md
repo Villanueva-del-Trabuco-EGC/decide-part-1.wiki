@@ -111,7 +111,7 @@ Para instalar VSCode en Ubuntu Linux se deben seguir los siguientes pasos:
  
  Para instalar las extensiones de VSCode, simplemente se dirige dentro de VSCode a la tienda de extensiones y se busca por su nombre
  
-_** Instalación de decide**_
+**Instalación de decide**
  
  1) Clone el repositorio
  2) Instale python3.8 con: 
@@ -129,7 +129,7 @@ source pyEnv/bin/activate
 cd decide
 python3.8 -m pip install -r requirements.txt
 
-5)Cree la DB y configurela
+5 )Cree la DB y configurela
 sudo su - postgres -c /etc/init.d/postgresql restart
 sudo su - postgres -c psql -c "create user decide with password 'decide'"
 sudo su - postgres psql -c "create database decide owner decide"
