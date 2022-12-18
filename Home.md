@@ -6,7 +6,7 @@
 
 ## Miembros del equipo (esfuerzo):
 
-| Miembro                              | Implicación |
+| Miembro                                                              | Implicación |
 | -------------------------------------------------------------------- | ----------- |
 | [Álvarez Caro, Pablo](https://github.com/Pabalvcar)                  | 10          |
 | [Marín Gómez, Pablo](https://github.com/TheNeoStormZ)                | 10          |
