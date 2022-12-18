@@ -129,7 +129,7 @@ source pyEnv/bin/activate
 cd decide
 python3.8 -m pip install -r requirements.txt
 
-5)Cree la DB y configurela
+5) Cree la DB y configurela
 sudo su - postgres -c /etc/init.d/postgresql restart
 sudo su - postgres -c psql -c "create user decide with password 'decide'"
 sudo su - postgres psql -c "create database decide owner decide"
