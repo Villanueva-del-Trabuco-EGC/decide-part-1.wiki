@@ -12,15 +12,15 @@
 
 ## Resumen de total de reuniones empleadas en el equipo
 
-Total de reuniones: 8
+Total de reuniones: 7
 
 Total de reuniones presenciales: 2
 
-Total de reuniones virtuales: 4
+Total de reuniones virtuales: 5
 
-Total de tiempo empleado en reuniones presenciales: 1/2h cada una (7h total)
+Total de tiempo empleado en reuniones presenciales: 1/2h cada una de media(7h total)
 
-Total de tiempo empleado en reuniones virtuales: 4h cada una (16 h en total)
+Total de tiempo empleado en reuniones virtuales: 4h cada una de media (16 h en total)
 
 ### 18/11/2022 ACTA 2022-01
 #### Asistentes: Todos los miembros tanto de villaueva-del-trabuco-1 como villaueva-del-trabuco-2
@@ -45,3 +45,9 @@ Total de tiempo empleado en reuniones virtuales: 4h cada una (16 h en total)
 #### Asistentes: Todos los miembros tanto de villaueva-del-trabuco-1 como villaueva-del-trabuco-2
 
  - Se va a crear una action que genere una imagen docker y la suba a dockerhub
+
+### 18/12/2022 ACTA 2022-04
+#### Asistentes: Todos los miembros de villaueva-del-trabuco-1
+
+ - Se ha revisado la entrega (cada equipo por su cuenta, villanueva-del trabuco-1 y villanueva-del trabuco-2)
+ - Se ha creado una release global (con una comunicación efimera telematica con villaueva-del-trabuco-2 para realizarla en conjunto)
