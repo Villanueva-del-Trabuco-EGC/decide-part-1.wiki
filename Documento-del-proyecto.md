@@ -74,6 +74,74 @@ También se encargará de generar los diferentes informes necesarios de estos re
 
 # Entorno de desarrollo
 
+El equipo usará las siguientes herramientas para desarrollar el proyecto:
+
+Microsoft Visual Studio Code (v1.73 o superior)
+Python 3.8
+Firefox 105
+Chrome 107
+Django 2.0.12
+Bootstrap 4
+
+En conjunto a estas herramientas, se hará uso de las siguientes extensiones del IDE utilizado:
+Soporte de Python en VSCode (Pylance)
+Live Share
+Spanish Language Pack for Visual Studio Code
+
+El framework Django, al cual desde ahora nos referiremos como Framework, será utilizado como la base del proyecto, administrando los modelos, las vistas y los controladores del proyecto. A este le asistirá Bootstrap, otro framework orientado a facilitar un desarrollo más ágil de las vistas, proporcionando un modelo básico de vista con características iniciales como la adaptación de la vista en función del dispositivo.
+
+La aplicación Visual Studio Code, a la cual nos referiremos como IDE, nos permitirá escribir el código de la aplicación, asistiendo en la tarea con sus extensiones mencionadas anteriormente. Para poder programar, será necesario un intérprete o compilador. En este proyecto se hará uso de Python.
+
+Tanto Firefox como Chrome se utilizarán para comprobar que la plataforma web funciona de la forma que se espera, haciendo uso si fuera necesario de sus relativas herramientas de desarrollo, incluidas por defecto.
+
+Intalación del eltorno:
+
+Linux:
+
+Para instalar VSCode en Ubuntu Linux se deben seguir los siguientes pasos:
+
+1 ) Dirijase a [https://code.visualstudio.com/download](https://code.visualstudio.com/download)
+ 2) Descarge el archivo .deb para la arquitectura de su sistema (normalmente suele ser x64, x86_64 o amd64)
+ 
+ 3) Abra una terminal en la carpeta donde haya descargado el fichero y ejecute:
+ 
+ sudo apt install ./<file>.deb
+ 
+ Donde <file> se sustituye por el nombre del archivo
+ 
+ Para instalar las extensiones de VSCode, simplemente se dirige dentro de VSCode a la tienda de extensiones y se busca por su nombre
+ 
+ Instalación de decide
+ 
+ 1) Clone el repositorio
+ 2) Instale python3.8 con: 
+ sudo apt update && sudo apt upgrade -y
+ sudo add-apt-repository ppa:deadsnakes/ppa -y
+ sudo apt update
+sudo apt install python3.8 python3.8-dev python3.8-venv python3-pip postgresql libpq-dev -y
+
+3) Instale chromium con su driver para los tests
+sudo apt install chromium-browser chromium-chromedriver
+
+4) Cree un entorno virtual e instale las dependencias de decide
+python3.8 -m venv pyEnv
+source pyEnv/bin/activate
+cd decide
+python3.8 -m pip install -r requirements.txt
+
+5)Cree la DB y configurela
+sudo su - postgres -c /etc/init.d/postgresql restart
+sudo su - postgres -c psql -c "create user decide with password 'decide'"
+sudo su - postgres psql -c "create database decide owner decide"
+
+cd decide
+cp local_settings.gactions.py local_settings.py
+
+python3.8 ./manage.py migrate
+
+Finalmente cree un superusuario en decide
+python3.8 ./manage.py createsuperuser
+
 # Ejercicio de propuesta de cambios
 
 # Conclusiones y trabajo futuro
