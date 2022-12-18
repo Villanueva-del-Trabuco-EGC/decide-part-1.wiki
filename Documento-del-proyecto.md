@@ -145,3 +145,24 @@ python3.8 ./manage.py createsuperuser
 # Ejercicio de propuesta de cambios
 
 # Conclusiones y trabajo futuro
+
+En conclusión, este cuatrimestre hemos aprendido la gestión y evaluación de proyectos grandes a pesar de este cambio de horario en comparación al año pasado el cual el cuatrimestre acaba en enero y se podría tener un baremos más de tiempo. 
+
+A continuación, se mencionan los cambios a mejorar y sus respectiva soluciones presentadas:
+
+**DJango 4**
+Como cambios futuros, se puede proponer una adaptación por completo del sistema a una versión de Django más reciente, como la versión 4 (a fecha de hoy, diciembre 2022), ya que en versiones futuras de Ubuntu y Python pueden haber más incompatibilidades.
+
+**Despliegue**
+También se podría añadir una instancia donde los estudiantes pudieran desplegar decide sin problema, ya que durante este curso (2022/23) no ha habido una alternativa oficial a heroku propuesta por el LSI. Se dijo que los profesores se reunirían para discutirlo, para no tener que hacer uso de alternativas de pago como CleverCloud, pero nunca se transmitió nada a los estudiantes.
+
+Para solucionar esa situación, la ETSII podría alojar servidores de despliegue tal y como se realizó en el curso 2020/21 con los servidores avantasia y warzone en la asignatura Sistemas Operativos, del departamento de Lenguajes y Sistemas Informáticos.
+
+**Problemas con la wiki**
+También puede proponerse como cambio, aunque no sea funcional, dejar de usar la wiki para evitar malentendidos y pasarse al servicio de Enseñanza Virtual, el cual, además, ofrece un servicio de notificaciones muy eficiente que avisa a los estudiantes de cada cambio y actualización en la asignatura, en lugar de tener que usar Telegram para estas, ya que obliga a los estudiantes a tener que registrarse en esta para poder tener algunas notificaciones.
+
+Si fuera imposible dejar de usar la wiki, al menos, mantener actualizada la ev con los datos de la wiki. 
+
+Si en cambio fuera un problema de software privativo, podría usarse la plataforma de Moodle tal y como ha usado la asignatura de Inteligencia Artificial, del Dpto. Ciencias de la Computación e Inteligencia Artificial. 
+
+Este software, al igual que Enseñanza Virtual y a diferencia de la Wiki, si ofrece un servicio de notificaciones por varias vías.
